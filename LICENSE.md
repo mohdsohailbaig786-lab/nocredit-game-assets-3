@@ -14,4 +14,5 @@ Full CC0 1.0 text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
 - Pixabay: not used.
 - CC-BY, CC-BY-SA, GPL, non-commercial or mixed licences: left out.
 - Dungeon Crawl Stone Soup tiles (two OpenGameArt packs): left out because the tile licence wording is not clear enough.
+- Magic Cliffs Environment (OpenGameArt): pack page says CC0 but its own licence file says CC-BY 3.0, so removed.
 - Items where the licence text could not be read: left out.

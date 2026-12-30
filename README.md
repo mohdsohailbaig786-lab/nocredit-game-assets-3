@@ -11,16 +11,16 @@ This is repo 3 of 3. The other two are its siblings:
 | Folder | What it holds | Assets | Size |
 |---|---|---|---|
 | textures/ | ambientCG 1K texture sets (colour, normal GL, roughness JPG) | 507 | 1012 MB |
-| sprites/ | 2D sprite images (PNG) from CC0 OpenGameArt packs | 9546 | 51 MB |
+| sprites/ | 2D sprite images (PNG) from CC0 OpenGameArt packs | 9540 | 51 MB |
 | ui/ | 2D UI, icon, button and prompt images (PNG) from CC0 OpenGameArt packs | 5909 | 24 MB |
 
-Total in this repo: 15962 assets, about 1.09 GB, 17061 files.
+Total in this repo: 15956 assets, about 1.09 GB, 17054 asset files (plus README.md, ASSETS.md and LICENSE.md).
 
 ## How assets are counted
 
 - One texture set (its colour, normal and roughness files together) = 1 asset.
 - One PNG image = 1 sprite or UI asset. Exact duplicate images (same file content found in two packs) are counted once.
-- Each folder of a pack has its licence or readme text kept in a _licence folder next to it.
+- Licence or readme text that came with a pack is kept with that pack. ASSETS.md lists the licence files for each pack.
 
 ## Files and sizes
 
@@ -39,6 +39,7 @@ On the GitHub page of this repo, click Code, then Download ZIP. Or clone it with
 
 - Pixabay (not used at all).
 - Anything with a CC-BY, CC-BY-SA, non-commercial or mixed licence.
+- Magic Cliffs Environment (OpenGameArt): the pack page says CC0, but its own licence file says CC-BY 3.0, so it was removed.
 - Two Dungeon Crawl tile packs (their licence wording is not clear enough to call it CC0).
 - Kenney.nl direct downloads (the site blocked automated access).
 - Quaternius (its packs are on Google Drive folders, not checked).
